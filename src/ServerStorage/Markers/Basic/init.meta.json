@@ -1,0 +1,7 @@
+{
+  "properties": {
+    "ToolTip": "Marker",
+    "CanBeDropped": false
+  },
+  "className": "Tool"
+}
